@@ -39,4 +39,4 @@ Questions, idées, alphas et révélations en direct : rejoins le Discord de TLF
 
 Le studio est solo aujourd'hui, et ouvert à des collaborations demain. Dev, artiste, testeur, musicien : fais-toi connaître sur [tlfstudio.fr/rejoindre](https://tlfstudio.fr/rejoindre) ou sur le Discord. Le programme de testeurs donne accès aux alphas avant tout le monde.
 
-<p align="center"><sub>© TLF Studio — identité visuelle et assets dans <a href="https://github.com/tlf-studio/brand">tlf-studio/brand</a></sub></p>
+<p align="center"><sub>© TLF Studio - identité visuelle et assets dans <a href="https://github.com/tlf-studio/brand">tlf-studio/brand</a></sub></p>
